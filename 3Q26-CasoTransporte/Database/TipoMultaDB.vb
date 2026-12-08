@@ -5,7 +5,7 @@ Imports System.Data.SqlClient
 Public Class TipoMultaDB
     Private ReadOnly _db As New DBHelper()
 
-    ' Lista los tipos con la cantidad de multas de cada uno (JOIN con Multas)
+    ' Lista los tipos con la cantidad de multas de cada uno 
     Public Function GetAll() As List(Of TipoMulta)
         Dim query As String =
             "SELECT t.IdTipoMulta, t.Descripcion, t.MontoBase, t.Activa, COUNT(m.IdMulta) AS CantidadMultas " &

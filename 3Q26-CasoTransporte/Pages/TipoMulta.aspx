@@ -1,7 +1,7 @@
 ﻿<%@ Page Title="Tipos de multa" Language="vb"
     MasterPageFile="~/Site.Master"
     AutoEventWireup="false"
-    CodeBehind="TipoMultaDB.aspx.vb"
+    CodeBehind="TipoMultaDB.vb"
     Inherits="_3Q26_CasoTransporte.TiposMulta" %>
 
 <asp:Content ID="BodyContent" 
