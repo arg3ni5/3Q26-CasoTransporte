@@ -123,7 +123,6 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="About.aspx" />
-    <Content Include="ConnectionStrings.config" />
     <Content Include="Contact.aspx" />
     <Content Include="Content\bootstrap-grid.css" />
     <Content Include="Content\bootstrap-grid.min.css" />
@@ -153,11 +152,11 @@
     <Content Include="Global.asax" />
     <Content Include="Login.aspx" />
     <Content Include="Pages\Personas.aspx" />
+    <Content Include="Pages\TipoMulta.aspx" />
     <Content Include="Pages\User.aspx" />
     <Content Include="Pages\Admin.aspx" />
     <Content Include="Pages\Multas.aspx" />
     <Content Include="Pages\Propietarios.aspx" />
-    <Content Include="Pages\TiposMulta.aspx" />
     <Content Include="Pages\Vehiculos.aspx" />
     <Content Include="Registro.aspx" />
     <Content Include="Scripts\bootstrap.bundle.js" />
@@ -188,6 +187,7 @@
     <Content Include="Content\bootstrap-grid.rtl.css.map" />
     <Content Include="Content\bootstrap-grid.min.css.map" />
     <Content Include="Content\bootstrap-grid.css.map" />
+    <Content Include="ConnectionStrings.config" />
     <None Include="Scripts\jquery-3.7.0.intellisense.js" />
     <Content Include="Scripts\jquery-3.7.0.js" />
     <Content Include="Scripts\jquery-3.7.0.min.js" />
@@ -236,6 +236,7 @@
       <SubType>ASPXCodebehind</SubType>
     </Compile>
     <Compile Include="Database\PersonaDB.vb" />
+    <Compile Include="Database\TipoMultaDB.vb" />
     <Compile Include="Database\UsuarioDB.vb" />
     <Compile Include="Default.aspx.vb">
       <SubType>ASPXCodeBehind</SubType>
@@ -314,13 +315,6 @@
       <DependentUpon>Propietarios.aspx</DependentUpon>
       <SubType>ASPXCodebehind</SubType>
     </Compile>
-    <Compile Include="Pages\TiposMulta.aspx.designer.vb">
-      <DependentUpon>TiposMulta.aspx</DependentUpon>
-    </Compile>
-    <Compile Include="Pages\TiposMulta.aspx.vb">
-      <DependentUpon>TiposMulta.aspx</DependentUpon>
-      <SubType>ASPXCodebehind</SubType>
-    </Compile>
     <Compile Include="Pages\Vehiculos.aspx.designer.vb">
       <DependentUpon>Vehiculos.aspx</DependentUpon>
     </Compile>
@@ -336,6 +330,7 @@
       <SubType>ASPXCodebehind</SubType>
     </Compile>
     <Compile Include="Services\PersonaService.vb" />
+    <Compile Include="Services\TipoMultaService.vb" />
     <Compile Include="Services\UsuarioService.vb" />
     <Compile Include="Site.Master.designer.vb">
       <DependentUpon>Site.Master</DependentUpon>

@@ -3,6 +3,7 @@
     Public Property Descripcion As String
     Public Property MontoBase As Decimal
     Public Property Activa As Boolean
+    Public Property CantidadMultas As Integer
 
     Public Sub New()
     End Sub
