@@ -10,6 +10,8 @@
 
     <%-- TODO Grupo C: reemplazar este aviso por el formulario y el GridView del módulo --%>
 
+    <%-- SECCIÓN REALIZADA POR OLDEMAR H --%>
+
     <div class="container-fluid mt-4">
 
         <h2 class="fw-bold">Tipos de multa</h2>
