@@ -71,4 +71,17 @@ Public Class VehiculoDB
         }
         Return _db.ExecuteNonQuery(query, params, tran) > 0
     End Function
+
+    Public Function GetById(idVehiculo As Integer) As Vehiculo
+        Dim query As String = SELECT_Vehiculo & "WHERE v.IdVehiculo = @IdVehiculo"
+        Dim params As New List(Of SqlParameter) From {
+            New SqlParameter("@IdVehiculo", idVehiculo)
+        }
+        Dim dt As DataTable = _db.ExecuteQuery(query, params)
+        If dt.Rows.Count > 0 Then
+            Return MapRowToVehiculo(dt.Rows(0))
+        End If
+        Return Nothing
+    End Function
+
 End Class

@@ -1,4 +1,6 @@
-﻿Public Class VehiculoService
+﻿Imports System.Data.SqlClient
+
+Public Class VehiculoService
     Private ReadOnly _vehiculoDB As New VehiculoDB()
 
     Public Function ListarVehiculos() As List(Of Vehiculo)
@@ -39,5 +41,12 @@
         If String.IsNullOrWhiteSpace(v.Modelo) Then Throw New ArgumentException("El modelo es obligatorio.")
         If v.IdPropietario <= 0 Then Throw New ArgumentException("Seleccione un propietario.")
     End Sub
+
+    Public Function ObtenerPorId(IdVehiculo As Integer) As Vehiculo
+        If IdVehiculo <= 0 Then
+            Throw New ArgumentException("El Id del Vehiculo no es válido.")
+        End If
+        Return _vehiculoDB.GetById(IdVehiculo)
+    End Function
 
 End Class
