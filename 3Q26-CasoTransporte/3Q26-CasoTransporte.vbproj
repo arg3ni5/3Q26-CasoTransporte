@@ -236,6 +236,7 @@
       <SubType>ASPXCodebehind</SubType>
     </Compile>
     <Compile Include="Database\PersonaDB.vb" />
+    <Compile Include="Database\PropietarioDB.vb" />
     <Compile Include="Database\UsuarioDB.vb" />
     <Compile Include="Default.aspx.vb">
       <SubType>ASPXCodeBehind</SubType>
@@ -336,6 +337,7 @@
       <SubType>ASPXCodebehind</SubType>
     </Compile>
     <Compile Include="Services\PersonaService.vb" />
+    <Compile Include="Services\PropietarioService.vb" />
     <Compile Include="Services\UsuarioService.vb" />
     <Compile Include="Site.Master.designer.vb">
       <DependentUpon>Site.Master</DependentUpon>
